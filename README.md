@@ -5,8 +5,6 @@ C++のオブジェクト指向を使ったシンプルな2Dシューティング
 
 ## 📂 フォルダ構成 (Directory Structure)
 
-プロジェクトは、役割ごとにきれいにモジュール化されています。
-
 ```text
 test_shootinggame/
 │
