@@ -17,14 +17,7 @@ test_shootinggame/
 │   └── images/              # ゲーム内で使用する画像格納フォルダ (Player, Enemy, Bullet等)
 │
 ├── program/                 # ゲームプログラム本編 (ソースコード)
-│   
 │                         
-│   
-│   
-│                       
-│   
-│               
-│                           
 │
 ├── game_main.cpp            # ゲームの全体ループ (エントリーポイント/初期化・更新・描画・解放)
 └── game_main.h              # game_mainのヘッダーファイル
