@@ -16,7 +16,6 @@ test_shootinggame/
 ├── graphics/                # グラフィックスリソース
 │   └── images/              # ゲーム内で使用する画像格納フォルダ (Player, Enemy, Bullet等)
 │
-├── program/                 # ゲームプログラム本編 (ソースコード)
 │                         
 │
 ├── game_main.cpp            # ゲームの全体ループ (エントリーポイント/初期化・更新・描画・解放)
